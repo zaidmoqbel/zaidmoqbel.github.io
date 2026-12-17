@@ -13,6 +13,7 @@ export default function ResumeSheet({ heading: H = "h1" }: { heading?: "h1" | "h
         <p className="sheet-contact">
           <span>{profile.location}</span>
           <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          <a href={profile.website}>{bare(profile.website)}</a>
           <a href={profile.github}>{bare(profile.github)}</a>
           {profile.linkedin && <a href={profile.linkedin}>{bare(profile.linkedin)}</a>}
           <span>{profile.availability}</span>

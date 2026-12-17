@@ -33,6 +33,8 @@ export const profile = {
   location: "Amman, Jordan",
   availability: "Available now",
   email: "zaidmoqbel01@gmail.com",
+  /** Shown on the résumé and CV. */
+  website: "https://zaidmoqbel.github.io",
   github: "https://github.com/zaidmoqbel",
   /** Leave empty to hide LinkedIn everywhere. */
   linkedin: "https://www.linkedin.com/in/zaid-moqbel",
