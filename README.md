@@ -2,7 +2,7 @@
 
 Zaid Moqbel's portfolio, built as a small desktop operating system. Next.js static export, React, TypeScript, plain CSS, no UI libraries.
 
-Live at https://zaidos.vercel.app
+Live at https://zaidmoqbel.github.io
 
 ## Run it
 
@@ -51,10 +51,10 @@ scripts/make-wallpapers.mjs  draws the wallpapers
 public/                  CV, wallpapers, screenshots, share image (og.png)
 ```
 
-## Deploy to Vercel
+## Publish
 
-1. Create an empty GitHub repository and push this folder to it.
-2. On vercel.com choose Add New, Project, and import the repository. Keep the default settings and press Deploy.
-3. If you add your own domain, set `NEXT_PUBLIC_SITE_URL` (for example `https://example.com`) under Settings, Environment Variables, then redeploy. Share previews and the sitemap use it.
+Push to `main`. GitHub Actions builds the site and publishes it to https://zaidmoqbel.github.io (see `.github/workflows/pages.yml`). Vercel also builds each push as a backup at https://zaidos.vercel.app, but some networks block `vercel.app` addresses, so share the GitHub one.
 
-`npm run build` also writes a plain static site to `out/`, which any static host can serve from the root of a domain.
+If the main address ever changes, update it in `app/site-url.ts`.
+
+`npm run build` writes a plain static site to `out/`, which any static host can serve from the root of a domain.
