@@ -2,6 +2,8 @@
 
 Zaid Moqbel's portfolio, built as a small desktop operating system. Next.js static export, React, TypeScript, plain CSS, no UI libraries.
 
+Live at https://zaidos.vercel.app
+
 ## Run it
 
 Needs Node.js 20.9 or newer.
