@@ -25,11 +25,13 @@ Everything the site says is in `content.ts`: bio, projects, experience, skills, 
 
 ## Update the CV
 
-The PDF is a print of the résumé page, so it always matches the site.
+The PDF is a print of the résumé page, so it always matches the site. After changing `content.ts`, run:
 
-1. Run `npm run dev` and open http://localhost:3000/resume/
-2. Print (Ctrl+P), choose "Save as PDF", A4, and turn off headers and footers.
-3. Save it over `public/cv/Zaid-Moqbel-CV.pdf`.
+```
+npm run cv
+```
+
+It builds the site and saves `public/cv/Zaid-Moqbel-CV.pdf`, then warns you if the CV no longer fits on one page. The first time, install the browser it prints with: `npx playwright install chromium`.
 
 ## Files
 
@@ -48,6 +50,7 @@ components/ResumeSheet.tsx  résumé layout, shared by the page, the app and the
 components/icons.tsx     icons, logo and avatar
 components/os.ts         app list, window state
 scripts/make-wallpapers.mjs  draws the wallpapers
+scripts/make-cv.mjs      prints the résumé page to the CV PDF
 public/                  CV, wallpapers, screenshots, share image (og.png)
 ```
 
