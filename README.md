@@ -57,7 +57,7 @@ public/                  CV, wallpapers, screenshots, share image (og.png)
 
 ## Publish
 
-Push to `main`. GitHub Actions builds the site and publishes it to https://zaidmoqbel.github.io (see `.github/workflows/pages.yml`). Vercel also builds each push as a backup at https://zaidos.vercel.app, but some networks block `vercel.app` addresses, so share the GitHub one.
+Push to `main`. GitHub Actions builds the site and publishes it to https://zaidmoqbel.github.io (see `.github/workflows/pages.yml`).
 
 If the main address ever changes, update it in `app/site-url.ts`.
 
