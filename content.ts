@@ -20,7 +20,11 @@ export type Project = {
   next?: string;
   links: Link[];
   /** Put the file in public/projects. Leave out if you have no image. */
-  image?: { src: string; alt: string; width: number; height: number };
+  image?: {
+    src: string; alt: string; width: number; height: number;
+    /** Optional taller version, shown on phones instead. */
+    narrow?: { src: string; width: number; height: number };
+  };
   /** Bullets for the résumé. Projects without them stay off it. */
   resume?: string[];
 };
@@ -73,6 +77,13 @@ export const projects: Project[] = [
     ],
     results: ["A complete working app, designed and built alone. Not measured with outside users yet."],
     links: [{ label: "Code on GitHub", href: "https://github.com/zaidmoqbel/command-horizon" }],
+    image: {
+      src: "/projects/command-horizon.svg",
+      alt: "Diagram of how Command Horizon works. Typing, mouse, idle time and window switching produce a focus score, which turns on Deep Work mode. During Deep Work, each Windows notification is checked against your rules: important ones show right away, the rest are held and replayed when Deep Work ends. The dashboard also has Gmail, GitHub and Jira widgets, with tokens kept in Windows PasswordVault.",
+      width: 1200,
+      height: 720,
+      narrow: { src: "/projects/command-horizon-tall.svg", width: 600, height: 1600 },
+    },
     resume: [
       "Built a Windows app that scores focus from activity signals and holds non-urgent notifications during deep work.",
       "Integrated Gmail, GitHub and Jira through REST APIs and OAuth, with tokens kept in Windows PasswordVault.",

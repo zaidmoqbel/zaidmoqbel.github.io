@@ -20,7 +20,7 @@ Open http://localhost:3000. To test the finished build: `npm run build`, then `n
 Everything the site says is in `content.ts`: bio, projects, experience, skills, links and search text. The desktop, terminal and résumé page all read from it.
 
 - **Add a project:** copy an entry in `projects`. Use `group: "featured"` for the main list or `"other"` for the folder.
-- **Add a screenshot:** put it in `public/projects`, then fill in `image` with its path, description and real pixel size. WebP around 1280 pixels wide works well.
+- **Add a screenshot:** put it in `public/projects`, then fill in `image` with its path, description and real pixel size. WebP around 1280 pixels wide works well. For phones you can add a taller version under `narrow`.
 - **Change or hide LinkedIn:** edit `profile.linkedin`. Leave it empty to hide the links.
 
 ## Update the CV
@@ -51,6 +51,7 @@ components/icons.tsx     icons, logo and avatar
 components/os.ts         app list, window state
 scripts/make-wallpapers.mjs  draws the wallpapers
 scripts/make-cv.mjs      prints the résumé page to the CV PDF
+scripts/make-diagram.mjs draws the Command Horizon diagram
 public/                  CV, wallpapers, screenshots, share image (og.png)
 ```
 

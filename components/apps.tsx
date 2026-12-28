@@ -79,7 +79,12 @@ export function ProjectDetail({ slug }: { slug?: string }) {
       <p className="lead">{p.summary}</p>
       <p className="muted">{p.status}</p>
       {p.links.length > 0 && <div className="row">{p.links.map((l, i) => <a key={l.href} className={i ? "btn" : "btn primary"} href={l.href} target="_blank" rel="noreferrer">{l.label}<span className="sr"> (opens in a new tab)</span></a>)}</div>}
-      {p.image && <img className="shot" src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" />}
+      {p.image && (
+        <picture>
+          {p.image.narrow && <source media="(max-width: 760px)" srcSet={p.image.narrow.src} width={p.image.narrow.width} height={p.image.narrow.height} />}
+          <img className="shot" src={p.image.src} alt={p.image.alt} width={p.image.width} height={p.image.height} loading="lazy" decoding="async" />
+        </picture>
+      )}
       {p.problem && <><h4>The problem</h4><p>{p.problem}</p></>}
       {p.built && <><h4>What I built</h4><ul>{p.built.map((b) => <li key={b}>{b}</li>)}</ul></>}
       {p.results && <><h4>Where it stands</h4><ul>{p.results.map((b) => <li key={b}>{b}</li>)}</ul></>}
